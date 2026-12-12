@@ -17,13 +17,13 @@
   "linkedIn": "LinkedIn",
   "theme": {
     "theme": "Thème",
-    "system": "Systèmm",
+    "system": "Système",
     "light": "Clair",
     "dark": "Sombre"
   },
   "intro": {
-    "softwareDeveloper": "Développeur Logiciel",
-    "subtitle": "Ingénieur logiciel spécialisé dans le développement d'applications Web et Mobile.\nOriginaire de Lyon, France, et actuellement basé à Séoul, en Corée du Sud.",
+    "softwareDeveloper": "Développeur Full-Stack",
+    "subtitle": "Développeur full-stack responsable de services complets, de l'application et du Web jusqu'au backend et à AWS.\nOriginaire de Lyon, France, et actuellement basé à Séoul, en Corée du Sud.",
     "viewProjects": "Voir les projets"
   },
   "about": {
@@ -31,7 +31,7 @@
     "title": "Créer des applications Web et Mobile avec passion",
     "descriptionPart1": "Initialement destiné à une carrière d'Ingénieur en Génie Electrique, j'ai développé une véritable passion pour le développement Web. En commençant par {javascript}, j'ai conçu des applications Web au fil de mes expériences professionnelles et de mes projets personnels, en utilisant diverses technologies telles que les SPA avec {react} et {vue}, ainsi que des applications SSR développées avec {next} et {nuxt}.",
     "descriptionPart2": "J'ai également participé au développement d'applications mobiles dans différents secteurs, toutes développées avec {flutter}, et actuellement disponibles sur le Google Play Store et l'App Store.",
-    "descriptionPart3": "Mon parcours professionnel m'a également permis d'acquérir de l'expérience en développement Backend avec {node}, en gestion de bases de données avec {sql}, ainsi qu'en administration d'environnements et déploiement d'applications sur {aws}.",
+    "descriptionPart3": "Aujourd'hui, en tant que seul développeur, je prends en charge un service complet : le backend {node}, la base de données ({sql}) et l'environnement {aws}. J'utilise Claude Code dans un cadre de règles et de vérifications propres à chaque dépôt pour livrer rapidement et en toute sécurité des fonctionnalités sur plusieurs dépôts.",
     "coreSkills": "Compétences principales"
   },
   "technology": {
@@ -60,14 +60,16 @@
         "title": "Développeur Full-Stack (Mobile & Web)",
         "company": "Smilemoa Inc.",
         "country": "Séoul, Corée du Sud",
-        "description": "Responsable du développement Front-end et Backend de Smile Checkup (Plateforme de réservation pour chirurgie réfractive, esthétique et orthodontie).",
+        "description": "Seul développeur de Smile Checkup (plateforme de réservation pour la chirurgie réfractive, les soins dentaires et la dermatologie), en charge de l'application, du site web, du back-office, du backend et d'AWS (4 dépôts, plus de 3 100 commits).",
         "part": [
-          "Développement et intégration de workflow {ai_agentic} au sein de l'entreprise",
-          "Application mobile {flutter} : refonte complète, architecture, routage, middleware, développement et maintenance en production.",
-          "Gestion de la base de données {mariaDb}, conception des tables et migrations avec Sequelize.",
-          "Conception de l'infrastructure de production sur {aws} et développement du backend {node} Express.",
-          "Développement de l'application Web {nuxt} et du système administrateur SPA en {vue}.",
-          "Conception et mise en place d'un système d'Analytics et de suivi des sessions."
+          "Application {flutter} : refonte de tous les écrans (environ 98 % du code actuel), plus de 20 publications de la v1.2.0 à la v1.6.2.",
+          "Back-office {vue} reconstruit (environ 98 % du code actuel) : tableaux de bord, gestion des publicités et des réservations, analytics, permissions par menu.",
+          "Site public {nuxt} créé de zéro : SSR, sitemaps et URL slug par hôpital pour le SEO.",
+          "Backend {node} Express : plus de 80 % du code écrit ou réécrit, 186 migrations {mariaDb}.",
+          "Facturation publicitaire des hôpitaux, enchères de bannières via WebSocket, pipeline d'analytics Firebase et BigQuery, synchronisation automatique des hôpitaux depuis les données publiques.",
+          "Environnement de production {aws} (EC2, ECR, Aurora, S3, CloudFront, Amplify), déploiement basé sur Docker.",
+          "Développement {ai_agentic} : Claude Code encadré par des règles propres à chaque dépôt (CLAUDE.md) et des étapes de vérification.",
+          "Maintenance des applications Android (Java) / iOS (Swift) 'Checkupmoa' et publication de la v4.1.0."
         ]
       },
       {
@@ -122,13 +124,13 @@
     "weather": "Météo"
   },
   "project": {
-    "projectTitle": "03 Projets",
+    "projectTitle": "03 - Projets",
     "mobileAndWeb": "Mobile & Web",
     "projects": [
       {
         "name": "smile",
         "title": "Smile Checkup",
-        "description": "Plateforme de santé proposant la réservation d'interventions ophtalmologiques, la comparaison d'hôpitaux et la recherche d'établissements à proximité. Développement d'un système d'administration et d'Analytics distinguant administrateurs et administrateurs hôpitaux."
+        "description": "Plateforme de comparaison et de réservation pour la chirurgie réfractive, les soins dentaires et la dermatologie. Seul développeur, j'ai reconstruit l'ensemble du code : application Flutter, site Nuxt, back-office Vue, backend Node.js et AWS."
       },
       {
         "name": "place",
@@ -172,7 +174,7 @@
         "schoolName": "Université de Technologie de Belfort-Montbéliard",
         "country": "Belfort, France",
         "department": "Énergie / Génie Électrique",
-        "degree": "Diplôme d'Ingénieur (accrédités CTI)",
+        "degree": "Diplôme d'Ingénieur (accrédité CTI)",
         "grade": "3.31 / 4.00",
         "part": [
           "Programmation avec Matlab et Simulink.",
@@ -206,84 +208,95 @@
   "overviewTitle": "Général",
   "featureTitle": "Fonctionnalité",
   "stackTitle": "Stack",
-  "galleryTitle": "Gallerie",
+  "galleryTitle": "Galerie",
   "theProblemAndSolution": "Problèmes & Solutions",
   "technologyUsed": "Technologies utilisées",
-  "featureDeveloped": "Principales Fonctionnalités Développé",
-  "keyScreens": "Key Screens",
+  "featureDeveloped": "Principales fonctionnalités développées",
+  "keyScreens": "Écrans principaux",
   "frontend": "Frontend",
   "backend": "Backend",
   "infrastructure": "Infrastructure",
-  "disclaimerImage": "The above images are owned by {company} and will not be used for commercial purposes, and will only be used for reference and personal purposes.",
+  "disclaimerImage": "Les images ci-dessus appartiennent à {company}. Elles ne sont pas utilisées à des fins commerciales, uniquement à titre de référence et d'usage personnel.",
 
   "smileProject": {
     "title": "Projets / Smile Checkup",
     "name": "Smile Checkup",
-    "company": "SmileMoa",
-    "description": "Smile Checkup est une plateforme de santé permettant aux utilisateurs de découvrir et de comparer des services médicaux ainsi que des offres promotionnelles dans différents domaines, notamment l'ophtalmologie (LASIK, LASEK, chirurgie de la cataracte), la dentisterie, la dermatologie, la chirurgie esthétique et les bilans de santé complets. L'application propose également des fonctionnalités telles que la recherche d'établissements médicaux à proximité, la comparaison entre hôpitaux et cliniques, les notifications des événements des établissements favoris, ainsi que les demandes de bilans de santé destinés aux entreprises.",
-    "role": "Full-Stack Dévelopement",
+    "company": "Smilemoa Inc.",
+    "description": "Smile Checkup est une plateforme de santé qui permet de comparer et de réserver des services médicaux et des offres promotionnelles en ophtalmologie (LASIK, LASEK, chirurgie de la cataracte, etc.), dentisterie, dermatologie, chirurgie esthétique et bilans de santé. Elle se compose d'une application mobile (Flutter), d'un site web public (Nuxt), d'un back-office pour les administrateurs et les hôpitaux (Vue) et d'une API backend (Node.js). En tant que seul développeur, je gère ces quatre dépôts ainsi que l'environnement AWS.",
+    "role": "Développement Full-Stack",
     "year": "2025-09 ~ présent",
-    "duration": "1 an (en cours)",
-    "team": "Entreprise",
-    "problemAndSolution": "Lorsque j'ai rejoint le projet, l'application mobile était déjà en partie développée, mais son architecture ne reposait pas sur une gestion d'état adaptée, des composants réutilisables ou une séparation claire de la logique métier. Par conséquent, j'ai jugé le code difficile à maintenir et à faire évoluer.pour la suite\n\nAprès avoir acquis une compréhension approfondie des fonctionnalités principales de l'application, j'ai entrepris une refonte complète du projet. Celle-ci a consisté à repenser l'architecture de gestion d'état, améliorer le système de navigation, séparer l'interface utilisateur de la logique métier et introduire des composants réutilisables. Environ trois mois ont été nécessaires pour transformer l'application en une base de code propre et maintenable, permettant ensuite le développement de nouvelles fonctionnalités de manière beaucoup plus efficace.\n\nLe backend ainsi que le schéma de la base de données ont également été repensés afin d'améliorer leur évolutivité et de faciliter l'ajout de futures fonctionnalités. Côté administration, j'ai mis en place une séparation claire entre les administrateurs de la plateforme et les administrateurs des hôpitaux, accompagnée d'un processus de validation des contenus avant leur publication. Enfin, j'ai conçu et développé un tableau de bord ainsi qu'un système d'analytique permettant de mieux comprendre le comportement des utilisateurs et l'utilisation de l'application, afin de favoriser une prise de décision fondée sur les données.",
+    "duration": "1 an et 4 mois (en cours)",
+    "team": "Seul développeur",
+    "problemAndSolution": "À mon arrivée en septembre 2025, les développeurs précédents étaient déjà partis, et dès la passation j'ai pris seul en charge l'application, le back-office, le backend et les serveurs. Le code s'était construit en ajoutant les fonctionnalités les unes sur les autres : la gestion d'état et la logique métier n'étaient pas séparées, et corriger un écran en cassait souvent un autre. Le service ne pouvant pas s'arrêter, j'ai continué à livrer des fonctionnalités tout en repensant le code, un domaine après l'autre.\n\nEn environ 16 mois, j'ai réalisé plus de 3 100 commits sur quatre dépôts. D'après le code actuel (git blame), j'ai écrit environ 98 % de l'application, environ 98 % du back-office, 100 % du nouveau site Nuxt et plus de 80 % du backend. L'application a été refondue écran par écran avec Cubit et go_router et publiée plus de 20 fois (v1.2.0 à v1.6.2). Le backend est passé aux modules ES avec des couches route / controller / service claires, et j'ai conçu 186 de ses 210 migrations de base de données.\n\nJ'ai aussi remis de l'ordre dans les données. Les données des hôpitaux, importées une seule fois et jamais mises à jour, sont désormais synchronisées automatiquement depuis l'API de données publiques coréennes, avec des exécutions découpées selon le quota journalier, une limite sur le nombre d'établissements fermés en une fois et une étape de validation par les administrateurs pour les hôpitaux partenaires. La première exécution en production a mis à jour 29 547 établissements et en a créé 6 562. La liste des régions, codée en dur dans l'application, le site, le back-office et le backend, provient maintenant d'une seule table et d'une seule API.\n\nJ'ai conçu et je gère les fonctionnalités liées au chiffre d'affaires : facturation publicitaire des hôpitaux (coût par réservation, prix par emplacement de bannière, points et solde, remboursements), enchères de bannières en temps réel via WebSocket, pipeline d'analytics quotidien de Firebase Analytics vers BigQuery (DAU, temps passé par écran, clics publicitaires, réservations par source) et tableaux de bord pour les hôpitaux. Côté sécurité, l'identité de l'utilisateur provient désormais du token et non plus des valeurs envoyées par le client, avec limitation des requêtes, contrôles SSRF et permissions administrateur par menu. Les mises en production suivent une règle pour que les anciennes versions de l'application continuent de fonctionner : ajouter le schéma par migration d'abord, retirer les colonnes du code d'abord.\n\nPour gérer seul quatre dépôts, j'utilise Claude Code dans un cadre de règles propres à chaque dépôt (CLAUDE.md) et de commandes de vérification (flutter analyze, vue-tsc, tests). Les décisions de conception, les commits, les déploiements et les migrations restent sous ma responsabilité, et les tests qui modifient des données ne tournent que sur une base de test locale. Je développe actuellement un nouveau service de bilans de santé, du modèle de données à la facturation et aux réservations, sur les quatre dépôts.",
     "frontendStack": [
       "Flutter",
-      "Bloc",
-      "Nuxt",
-      "Vue (SPA)",
-      "Chart.js",
-      "Tailwind"
+      "Cubit (BLoC), go_router",
+      "Nuxt 4 (SSR)",
+      "Vue 3 (Vite, SPA)",
+      "TypeScript",
+      "Pinia",
+      "Tailwind, shadcn",
+      "Chart.js, Tiptap"
     ],
     "backendStack": [
-      "Node.js",
-      "Docker",
+      "Node.js (Express)",
       "Sequelize",
+      "SQL (MariaDB / Aurora)",
+      "WebSocket (Socket.IO)",
       "Cron scheduler",
-      "WebSocket",
-      "SQL (MariaDB)",
-      "Firebase FCM & Analytics"
+      "Docker",
+      "Firebase (FCM, Analytics, App Check)",
+      "Google BigQuery"
     ],
     "infrastructureStack": [
       "AWS",
       "Load Balancer, Private VPC, EC2",
-      "S3",
-      "Elastic Container Registry"
+      "Elastic Container Registry",
+      "Aurora (MariaDB)",
+      "Secrets Manager",
+      "S3, CloudFront",
+      "Amplify"
     ],
     "mobileFeature": [
-      "Recherche d'événements basée sur la localisation",
-      "Connexion via les réseaux sociaux avec gestion des sessions (tokens d'accès et de rafraîchissement)",
-      "Intégration d'Analytics avec Firebase et développement d'un système de suivi personnalisé (temps passé sur les écrans, suivi des sessions)",
-      "Routage, deep linking et contrôle d'accès aux routes publiques/privées",
-      "Base de données SQLite locale",
-      "Vérification du numéro de téléphone coréen (API KCP)",
-      "Gestion des versions sur l'App Store et Google Play"
+      "Refonte de tous les écrans (Cubit, go_router), passage à Flutter 3.47 et Swift Package Manager",
+      "Connexion via les réseaux sociaux (Kakao, Naver, Google, Apple) avec tokens d'accès et de rafraîchissement",
+      "Vérification du numéro de téléphone coréen (KCP), vérification étudiant et salarié",
+      "Recherche d'hôpitaux et d'événements sur carte (Naver Map) avec publicités géolocalisées",
+      "Réservation familiale et délégation, avis, questions-réponses, favoris et comparaison",
+      "Versions des conditions d'utilisation avec nouveau consentement au lancement",
+      "Deep links et universal links, notifications FCM et rappels de réservation",
+      "Firebase Analytics et suivi personnalisé (temps passé par écran, sessions)",
+      "Plus de 20 publications sur l'App Store et Google Play"
     ],
     "webFeature": [
-      "Backoffice avec tableau de bord et Analytics (Chart.js)",
-      "Gestion des sessions basée sur les cookies",
-      "Pages de détail avec rendu côté serveur",
+      "Site public Nuxt 4 créé de zéro (SSR, sitemaps, URL slug par hôpital, SEO)",
       "Deep linking du Web vers l'application",
-      "Optimisation SEO"
+      "Back-office unique pour administrateurs et hôpitaux, permissions par menu",
+      "Tableaux de bord et analytics (DAU, temps passé, clics publicitaires, réservations par source)",
+      "Soumission, validation et enchères des bannières publicitaires",
+      "CMS de blog, annonces et FAQ en texte enrichi (Tiptap)",
+      "Authentification administrateur par cookie"
     ],
     "backendFeature": [
-      "Déploiement basé sur Docker (production/développement/local)",
-      "Workflow de déploiement automatisé avec AWS",
-      "Migration et gestion de la base de données",
-      "Vérification des tokens JWT via middleware",
-      "Système d'enchères en temps réel avec WebSocket",
-      "Recherche d'hôpitaux et d'événements basée sur les coordonnées",
-      "Vérification côté serveur du numéro de téléphone coréen (API KCP)"
+      "Plus de 80 % du backend écrit ou réécrit, passage aux modules ES",
+      "186 migrations de base de données et règle de mise en production sans interruption",
+      "Facturation publicitaire des hôpitaux (coût par réservation, prix des bannières, points et solde, remboursements)",
+      "Enchères de bannières en temps réel via WebSocket",
+      "Tâches d'analytics quotidiennes avec Firebase Analytics et BigQuery",
+      "Synchronisation automatique des hôpitaux depuis les données publiques coréennes (29 547 mis à jour, 6 562 créés)",
+      "Identité utilisateur par token, limitation des requêtes, contrôles SSRF",
+      "Déploiement basé sur Docker (production/développement/local)"
     ]
   },
 
   "place": {
-    "title": "Projects / Locaplace",
+    "title": "Projets / Locaplace",
     "name": "Locaplace",
     "company": "Plare Inc.",
     "description": "Application mobile immobilière basée sur la localisation, intégrant la vérification d'identité, les paiements et une messagerie instantanée.",
-    "role": "Front-end Dévelopement",
+    "role": "Développement Front-end",
     "year": "2025-02 ~ 2025-09",
-    "duration": "11 mois",
+    "duration": "8 mois",
     "team": "Entreprise",
     "problemAndSolution": "Le service principal de l'application utilise la localisation de l'utilisateur pour rechercher des hébergements à proximité. J'ai intégré l'API Kakao afin de convertir les coordonnées de l'utilisateur (latitude et longitude) en adresses en Corée du Sud, permettant ainsi d'afficher et d'utiliser les informations de localisation sous une forme plus compréhensible pour l'utilisateur.\n\nL'application propose deux modes, voyageur et hôte, similaires au fonctionnement d'Airbnb. Cela nécessitait plusieurs niveaux de contrôle d'accès afin de déterminer si un utilisateur disposait des autorisations nécessaires pour accéder aux fonctionnalités de voyageur et/ou d'hôte. À l'aide de Flutter Bloc et des redirections du routeur, j'ai mis en place des contrôles de sécurité au niveau de chaque route afin de déterminer si celle-ci était publique ou nécessitait une authentification, puis si elle appartenait à la section voyageur ou hôte. Cette même logique a été appliquée aux liens profonds (deep links). Par exemple, lorsqu'un utilisateur en mode hôte ouvrait un lien associé au mode voyageur, l'application vérifiait d'abord si l'utilisateur disposait des droits nécessaires pour accéder à ce mode, basculait vers le mode correspondant si cela était autorisé, puis vérifiait les droits d'accès à la route demandée avant d'effectuer la navigation.\n\nL'application intègre également un système de paiement, ce qui a nécessité une intégration soigneuse de WebView avec des configurations différentes pour iOS et Android. J'ai mis en place la communication avec la WebView ainsi que les échanges avec le backend afin de garantir le bon fonctionnement des opérations liées aux paiements sur les deux plateformes.\n\nUn autre besoin important concernait la traduction en temps réel entre le coréen et l'anglais. Par exemple, lorsqu'un hôte rédigeait la description de son hébergement en anglais, les utilisateurs coréens devaient pouvoir la consulter naturellement en coréen, et inversement. Pour les contenus statiques, tels que les noms de catégories et les autres textes prédéfinis, j'ai mis en place Flutter Localization avec des fichiers ARB afin de gérer les traductions et de les appliquer en fonction de la langue de l'utilisateur. Pour les contenus dynamiques générés par les utilisateurs, j'ai intégré l'API Papago afin de fournir une traduction automatique.\n\nLes appels fréquents à l'API de traduction pouvant entraîner des coûts importants et une utilisation réseau inutile, j'ai mis en place un système de cache à plusieurs niveaux. Les traductions sont d'abord mises en cache pour la session en cours, puis également enregistrées localement dans une base de données SQLite sur l'appareil. Cela permet d'éviter de traduire plusieurs fois les mêmes mots ou phrases, tout en réduisant l'utilisation de l'API et le temps de réponse.",
     "frontendStack": [
@@ -297,15 +310,15 @@
     "mobileFeature": [
       "Recherche de logement basée sur la localisation (Kakao API)",
       "Application multilangue Anglais/Coréen avec traduction automatique (Papago API)",
-      "Integration d'un système de paiement (different pour iOS at Android)",
+      "Intégration d'un système de paiement (différent pour iOS et Android)",
       "Système de chat en temps réel (Firebase Firestore)",
-      "Vérification d'identité par télephone et compte bancaire coréen (NICE API)",
-      "Push Notification et modification de l'UI accordément",
+      "Vérification d'identité par téléphone et compte bancaire coréen (NICE API)",
+      "Notifications push avec routage et mise à jour de l'interface",
       "Management de l'application, du déploiement et des mises à jour sur l'App Store / Google Play Store"
     ],
     "webFeature": [
       "Développement d'un Backoffice avec Next (SSR)",
-      "Création d'une page de presentation pour l'application"
+      "Création d'une page de présentation pour l'application"
     ]
   },
 
@@ -314,15 +327,15 @@
     "name": "The Hanaro v2",
     "company": "wiilit",
     "description": "Une application mobile de santé personnalisée et tout-en-un proposée par la Hanaro Medical Foundation. L'application permet aux utilisateurs de réserver facilement leurs bilans de santé, de consulter leurs résultats et de suivre leurs habitudes quotidiennes depuis leur téléphone, notamment leur consommation d'eau, temps de sommeil et leurs mesures InBody (IMC). Les utilisateurs peuvent également gagner des points en accomplissant différentes missions, dépenser ces points dans la boutique et se mesurer à d'autres utilisateurs au sein de ligues.",
-    "role": "Front-end Dévelopement",
+    "role": "Développement Front-end",
     "year": "2024-03 ~ 2025-02",
-    "duration": "11 mois",
+    "duration": "1 an",
     "team": "Entreprise",
     "problemAndSolution": "L'un des principaux défis consistait à développer une application de santé multiplateforme tout en prenant en compte les différences entre Android et iOS. Au cours du développement, Google a abandonné l'API Google Fit, ce qui a nécessité une refonte de l'intégration des données de santé en utilisant Health Connect sur Android, tout en conservant la compatibilité avec iOS. Cela a impliqué la mise en place de flux d'autorisations spécifiques à chaque plateforme, de traitements de données adaptés, ainsi que de nombreux tests sur différents appareils.\n\nAfin d'améliorer la maintenabilité du projet, j'ai standardisé les modèles d'API et les méthodes de communication avec l'équipe backend. J'ai également développé des composants réutilisables pour des fonctionnalités telles que les graphiques et le système de missions intégré à l'application, tout en poursuivant un refactoring continu selon les bonnes pratiques des versions récentes de Flutter. J'ai également renforcé la fiabilité de l'application en mettant en œuvre une gestion robuste des erreurs des API internes, en ajoutant une base de données locale, et en intégrant Firebase Messaging, l'authentification via les réseaux sociaux, les liens profonds (deep links) et le partage via KakaoTalk.\n\nEnfin, j'ai préparé l'application pour sa mise en production en configurant les autorisations propres à chaque plateforme, les fichiers AndroidManifest et Info.plist, en gérant les déploiements TestFlight et en répondant aux exigences des procédures de validation des stores, ce qui a permis une publication fluide sur l'App Store.",
     "frontendStack": ["React", "Figma", "Html", "CSS", "Chart.js", "REST API"],
     "mobileFeature": [
-      "Accès aux applications de santé (Google Fit, Samsung Health, iOS Santé) pour afficher le nombre de pas, les calories consommées ainsi que l'activités",
-      "Test InBody et affichage des resultats par connexion Bluetooth a une balance Xiaomi",
+      "Accès aux applications de santé (Google Fit, Samsung Health, iOS Santé) pour afficher le nombre de pas, les calories consommées ainsi que l'activité",
+      "Test InBody et affichage des résultats par connexion Bluetooth à une balance Xiaomi",
       "Création de graphique pour affichage de données par semaines et mois (Fl Chart)",
       "Base de données SQLite dans l'application",
       "Implémentation de Firebase Messaging",
@@ -331,9 +344,9 @@
     ],
     "webFeature": [
       "Analytics (Chart.js)",
-      "Download graph to specified image size",
-      "Convert data to Excel",
-      "Optimize React re-rendering"
+      "Téléchargement des graphiques à la taille d'image souhaitée",
+      "Export des données vers Excel",
+      "Optimisation du re-rendu React"
     ]
   },
 
@@ -342,7 +355,7 @@
     "name": "Application Météo",
     "company": "Projet Personnel",
     "description": "Application Web météo fournissant les prévisions météorologiques et les informations sur la qualité de l'air en Corée du Sud, grâce aux API de l'Administration météorologique coréenne et de la Korea Environment Corporation.",
-    "role": "Front-end Développement",
+    "role": "Développement Front-end",
     "year": "2023-09 ~ 2024-04",
     "duration": "7 mois",
     "team": "Personnel",

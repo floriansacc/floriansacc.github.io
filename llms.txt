@@ -1,6 +1,6 @@
 # Florian Sacchetti Portfolio
 
-> Portfolio of Florian Sacchetti, a Software Engineer specializing in web and mobile application development. The portfolio presents his professional experience, education, technical skills, and selected projects. The website is available in English, French, and Korean.
+> Portfolio of Florian Sacchetti, a full-stack developer building mobile apps (Flutter), web applications (Vue / Nuxt, React / Next.js), Node.js backends and AWS infrastructure. The portfolio presents his professional experience, education, technical skills, and selected projects. The website is available in English, French, and Korean.
 
 ## About
 
@@ -8,7 +8,7 @@ Overview of Florian Sacchetti's background, software engineering experience, and
 
 ## Career
 
-Professional experience in mobile, web, and full-stack development, including work with Flutter, Vue, Nuxt, React, Node.js, databases, AWS, analytics, and application architecture.
+Professional experience in mobile, web, and full-stack development, including work with Flutter, Vue, Nuxt, React, Node.js, databases, AWS, analytics, and application architecture. Currently the sole developer of Smile Checkup at Smilemoa, in charge of the app, website, back-office, backend and AWS environment.
 
 ## Projects
 
