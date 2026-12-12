@@ -10,10 +10,10 @@
           <div class="flex-col"></div>
         </div> -->
         <div
-          class="grid w-full justify-items-center gap-4 md:grid-cols-2 print:grid-cols-3"
+          class="grid w-full justify-items-center gap-4 md:grid-cols-2 print:grid-cols-1"
         >
           <div
-            class="flex flex-col gap-4 md:max-w-[400px] print:col-span-2 print:max-w-none print:flex-row"
+            class="flex flex-col gap-4 md:max-w-[400px] print:w-2/3 print:max-w-none print:flex-row print:justify-self-start"
           >
             <div
               class="border-line-strong flex aspect-[9/19] shrink-0 overflow-hidden rounded-md border border-solid print:min-w-0 print:flex-1"
@@ -35,7 +35,7 @@
             </div>
           </div>
           <div
-            class="border-line-strong flex max-w-[400px] shrink-0 overflow-hidden rounded-md border border-solid print:aspect-[9/19] print:w-full print:self-start"
+            class="border-line-strong flex max-w-[400px] shrink-0 overflow-hidden rounded-md border border-solid print:hidden"
           >
             <img
               src="/assets/non-allowed/images/place/place_app_image_long.png"

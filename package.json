@@ -6,7 +6,11 @@
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc -b && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "pdf": "node scripts/export-pdf.mjs",
+    "pdf:ko": "node scripts/export-pdf.mjs ko",
+    "pdf:en": "node scripts/export-pdf.mjs en",
+    "pdf:fr": "node scripts/export-pdf.mjs fr"
   },
   "dependencies": {
     "@lucide/vue": "^1.18.0",
