@@ -4,14 +4,14 @@
     <p
       v-if="mobileTitle"
       :class="[
-        'title-mono bg-bg-basic/50 sticky top-6 z-45 mb-4 block w-full px-9 pt-10 backdrop-blur-sm md:hidden',
+        'title-mono bg-bg-basic/50 sticky top-6 z-45 mb-4 block w-full px-9 pt-10 backdrop-blur-sm md:hidden print:hidden',
       ]"
     >
       {{ mobileTitle }}
     </p>
     <div
       :class="[
-        'flex h-fit w-full flex-col px-5 pb-10 md:px-[2vw] xl:px-[5vw] xl:pb-20',
+        'flex h-fit w-full flex-col px-5 pb-10 md:px-[2vw] xl:px-[5vw] xl:pb-20 print:min-h-0',
         paddingTopClass,
         minHClass,
       ]"

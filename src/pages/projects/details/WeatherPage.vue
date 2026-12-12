@@ -12,7 +12,7 @@
           <img
             :src="imageUrl"
             alt="weather-image"
-            class="bg-bg-alternative border-line-strong flex aspect-auto w-full flex-1 shrink-0 overflow-hidden rounded-md border border-solid sm:max-h-[70vh] sm:w-auto md:justify-self-end"
+            class="bg-bg-alternative border-line-strong flex aspect-auto w-full flex-1 shrink-0 overflow-hidden rounded-md border border-solid sm:max-h-[70vh] sm:w-auto md:justify-self-end print:col-span-2 print:justify-self-center"
           />
 
           <video
@@ -21,7 +21,7 @@
             playsinline
             :src="videoUrl"
             :alt="videoUrl"
-            class="bg-bg-alternative border-line-strong flex aspect-auto w-full shrink-0 justify-self-center overflow-hidden rounded-md border border-solid sm:max-h-[70vh] sm:w-auto md:justify-self-start"
+            class="bg-bg-alternative border-line-strong flex aspect-auto w-full shrink-0 justify-self-center overflow-hidden rounded-md border border-solid sm:max-h-[70vh] sm:w-auto md:justify-self-start print:hidden"
           ></video>
         </div>
       </template>

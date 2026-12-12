@@ -64,7 +64,7 @@
   <SectionLayout
     v-if="featureList && featureList.length > 0"
     min-h-class="min-h-fit"
-    class="mb-10 md:mb-16"
+    class="mb-10 md:mb-16 print:break-inside-avoid"
     :mobile-title="titleBuilder.mainFeature"
   >
     <div class="flex flex-col items-start gap-y-4 md:px-5">
@@ -107,7 +107,7 @@
   <!-- ------------------ -->
   <SectionLayout
     min-h-class="min-h-fit"
-    class="mb-10 md:mb-16"
+    class="mb-10 md:mb-16 print:break-inside-avoid"
     :mobile-title="titleBuilder.technologyUsed"
   >
     <div class="flex flex-col items-start gap-y-4 md:px-5">

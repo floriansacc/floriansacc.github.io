@@ -1,7 +1,7 @@
 <template>
   <nav
     :class="[
-      'border-line-strong bg-bg-claude/50 sticky top-0 z-49 flex h-14 items-center justify-between border-b border-solid px-3 py-2 backdrop-blur-sm transition-colors lg:px-5',
+      'border-line-strong bg-bg-claude/50 sticky top-0 z-49 flex h-14 items-center justify-between border-b border-solid px-3 py-2 backdrop-blur-sm transition-colors lg:px-5 print:hidden',
     ]"
   >
     <div

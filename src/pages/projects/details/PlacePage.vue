@@ -9,10 +9,14 @@
         <!-- <div class="flex">
           <div class="flex-col"></div>
         </div> -->
-        <div class="grid w-full justify-items-center gap-4 md:grid-cols-2">
-          <div class="flex flex-col gap-4 md:max-w-[400px]">
+        <div
+          class="grid w-full justify-items-center gap-4 md:grid-cols-2 print:grid-cols-3"
+        >
+          <div
+            class="flex flex-col gap-4 md:max-w-[400px] print:col-span-2 print:max-w-none print:flex-row"
+          >
             <div
-              class="border-line-strong flex aspect-[9/19] shrink-0 overflow-hidden rounded-md border border-solid"
+              class="border-line-strong flex aspect-[9/19] shrink-0 overflow-hidden rounded-md border border-solid print:min-w-0 print:flex-1"
             >
               <img
                 :src="keyScreenUrlList[0]"
@@ -21,7 +25,7 @@
               />
             </div>
             <div
-              class="border-line-strong flex aspect-[9/19] shrink-0 overflow-hidden rounded-md border border-solid"
+              class="border-line-strong flex aspect-[9/19] shrink-0 overflow-hidden rounded-md border border-solid print:min-w-0 print:flex-1"
             >
               <img
                 :src="keyScreenUrlList[1]"
@@ -31,7 +35,7 @@
             </div>
           </div>
           <div
-            class="border-line-strong flex max-w-[400px] shrink-0 overflow-hidden rounded-md border border-solid"
+            class="border-line-strong flex max-w-[400px] shrink-0 overflow-hidden rounded-md border border-solid print:aspect-[9/19] print:w-full print:self-start"
           >
             <img
               src="/assets/non-allowed/images/place/place_app_image_long.png"

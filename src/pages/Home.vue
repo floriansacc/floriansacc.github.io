@@ -5,12 +5,15 @@
       :section-ref="(el) => (sectionRefs[0] = el as HTMLElement)"
     />
     <Section2Career
+      class="print:break-before-page"
       :section-ref="(el) => (sectionRefs[1] = el as HTMLElement)"
     />
     <Section3Project
+      class="print:break-before-page"
       :section-ref="(el) => (sectionRefs[2] = el as HTMLElement)"
     />
     <Section4Education
+      class="print:break-before-page"
       :section-ref="(el) => (sectionRefs[3] = el as HTMLElement)"
     />
 

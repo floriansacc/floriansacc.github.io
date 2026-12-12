@@ -11,6 +11,7 @@
           class="grid h-fit w-full justify-items-center gap-4 md:grid-cols-4"
         >
           <FloatingComponent
+            class="print:hidden"
             :image-box1="floatingIcons[1]"
             :image-box2="floatingIcons[2]"
           />

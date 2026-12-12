@@ -30,7 +30,7 @@
         <p>{{ $t("linkedIn") }}</p>
       </a>
     </div>
-    <ThemeSelector />
+    <ThemeSelector class="print:hidden" />
   </div>
 </template>
 

@@ -15,7 +15,7 @@
     <div
       v-for="(item, i) in $tm('school.details')"
       :key="`school-${i}-grid`"
-      class="border-line-strong relative grid grid-cols-1 gap-y-2 border-b border-solid px-4 py-10 last:border-0 md:grid-cols-4 md:gap-x-6 lg:gap-x-10 xl:gap-x-12"
+      class="border-line-strong relative grid grid-cols-1 gap-y-2 border-b border-solid px-4 py-10 last:border-0 md:grid-cols-4 md:gap-x-6 lg:gap-x-10 xl:gap-x-12 print:break-inside-avoid"
     >
       <div
         class="flex flex-row justify-between gap-1 sm:pt-0.5 md:flex-col md:justify-start md:gap-4 md:pt-1.5"

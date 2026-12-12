@@ -14,7 +14,7 @@
     <div
       v-for="(item, i) in $tm('career.career')"
       :key="`career-${i}-grid`"
-      class="border-line-strong relative grid grid-cols-1 gap-y-4 border-b border-solid px-4 py-10 last:border-0 md:grid-cols-4 md:gap-x-6 lg:gap-x-10 xl:gap-x-12"
+      class="border-line-strong relative grid grid-cols-1 gap-y-4 border-b border-solid px-4 py-10 last:border-0 md:grid-cols-4 md:gap-x-6 lg:gap-x-10 xl:gap-x-12 print:break-inside-avoid print:py-6"
     >
       <div class="sm:pt-0.5 md:pt-1.5">
         <p class="subtitle-mono">{{ item.period }}</p>

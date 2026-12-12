@@ -19,7 +19,7 @@
         v-for="(item, i) in $tm('project.projects')"
         :key="`project-info-${i}`"
         :class="[
-          'group border-line-strong sm:hover:border-label-alternative flex cursor-pointer flex-col gap-4 rounded-sm border border-solid p-8 shadow-xs transition-colors',
+          'group border-line-strong sm:hover:border-label-alternative flex cursor-pointer flex-col gap-4 rounded-sm border border-solid p-8 shadow-xs transition-colors print:break-inside-avoid',
         ]"
         @click="
           typeof i === 'number'

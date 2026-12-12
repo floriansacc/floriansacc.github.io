@@ -71,6 +71,45 @@ body {
   }
 }
 
+/* Print / PDF export: hide navigation, always light theme. */
+@media print {
+  @page {
+    margin: 40px 0;
+  }
+
+  :root,
+  .dark {
+    --label-normal: #222222;
+    --label-alternative: #878787;
+    --label-grey: #717182;
+    --label-hover: #7d7d7d;
+    --bg-claude: #ffffff;
+    --bg-basic: #ffffff;
+    --bg-alternative: #dadada;
+    --bg-muted: oklch(98.4% 0.003 247.858);
+    --muted: oklch(92.9% 0.013 255.508);
+    --line-strong: #dedede;
+    --line-self: #dedede;
+  }
+
+  html,
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  img {
+    break-inside: avoid;
+  }
+
+  h1,
+  h2,
+  h3,
+  .title-mono {
+    break-after: avoid;
+  }
+}
+
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }

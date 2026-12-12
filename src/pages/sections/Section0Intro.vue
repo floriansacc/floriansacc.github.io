@@ -19,7 +19,9 @@
           {{ $t("intro.subtitle") }}
         </h2>
 
-        <div class="flex items-center gap-2 self-center sm:self-auto">
+        <div
+          class="flex items-center gap-2 self-center sm:self-auto print:hidden"
+        >
           <CustomButton @click="scrollToIndex(2)" class="group">
             {{ $t("intro.viewProjects") }}
             <ArrowRight

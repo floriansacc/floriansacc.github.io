@@ -5,7 +5,7 @@
   >
     <div
       :class="[
-        'relative h-full w-full transition-transform duration-700 ease-in-out select-none backface-hidden transform-3d',
+        'relative h-full w-full transition-transform duration-700 ease-in-out select-none backface-hidden transform-3d print:transform-none',
         isReversed ? 'rotate-y-180' : '',
       ]"
     >
@@ -33,7 +33,7 @@
       </div>
 
       <div
-        class="border-line-strong absolute top-0 z-10 h-full w-full rotate-y-180 overflow-hidden rounded-lg border border-solid backface-hidden"
+        class="border-line-strong absolute top-0 z-10 h-full w-full rotate-y-180 overflow-hidden rounded-lg border border-solid backface-hidden print:hidden"
       >
         <img
           :src="imageList.back"
